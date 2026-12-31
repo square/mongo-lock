@@ -1,8 +1,11 @@
 # Distributed Locks in MongoDB
 
-[![Build Status](https://travis-ci.org/square/mongo-lock.svg?branch=master)](https://travis-ci.org/square/mongo-lock)
+> [!WARNING]
+> **This project is retired.** It gets no more updates, including security fixes, and open issues and pull requests will not be reviewed.
+>
+> The code moved into the one project at Block that still uses it, and is maintained there. That project is not public. If you depend on this package, fork it and maintain your copy, or move to another library. The [Apache 2.0 license](LICENSE) has not changed.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/square/mongo-lock)](https://goreportcard.com/report/github.com/square/mongo-lock)
-[![Coverage Status](https://coveralls.io/repos/github/square/mongo-lock/badge.svg?branch=master&)](https://coveralls.io/github/square/mongo-lock?branch=master)
 [![GoDoc](https://godoc.org/github.com/square/mongo-lock?status.svg)](https://godoc.org/github.com/square/mongo-lock)
 
 This package provides a Go client for creating distributed locks in MongoDB.
